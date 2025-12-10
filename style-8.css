@@ -1,0 +1,555 @@
+body {
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+margin: 0px;
+
+}
+
+p {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+header{
+padding: 105px 0px;
+background-image: linear-gradient(to right, rgb(128, 64, 255), rgb(0, 14, 203));
+color: white;
+letter-spacing: 1px;
+display: flex;
+justify-content: space-around;
+align-items: center;
+flex-wrap: wrap;
+
+}
+
+header h1 {
+width: 100%;
+text-align: center;
+margin-top: 60px;
+font-size: 55px;
+
+}
+
+header p {
+width: 100%;
+text-align: center;
+font-size: 25px;
+margin-top: 7px;
+
+}
+
+header h2 {
+color: white;
+
+}
+
+button {
+background-color: rgba(128, 128, 128, 0);
+border: 0px;
+color: rgb(255, 255, 255);
+font-size: 16px;
+transition: 0.3s;
+cursor: pointer;
+
+}
+
+button:hover {
+color: rgb(255, 221, 0);
+
+}
+
+.butt {
+background-color: rgb(255, 204, 0);
+color: black;
+width: 170px;
+height: 35px;
+border-radius: 5px;
+cursor: pointer;
+
+}
+
+.butt:hover {
+background-color: rgb(226, 181, 0);
+color: black;
+
+}
+
+div {
+padding: 80px 0px;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+
+div h3 {
+font-size: 25px;
+letter-spacing: 1px;
+margin: 50px 130px;
+
+}
+
+div p {
+font-size: 16px;
+margin: 25px 130px;
+
+}
+
+div ul {
+font-size: 15px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin: 1px 130px;
+
+}
+
+div img {
+
+height: 450px;
+border-radius: 10px;
+margin-right: 60px;
+
+}
+
+main {
+background-color: rgb(245, 245, 245);
+padding: 105px 0px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+gap: 20px;
+
+}
+
+main h1 {
+margin: 0px 140px 25px;
+letter-spacing: 2px;
+width: 100%;
+    
+}
+
+main nav {
+background-color: rgb(255, 255, 255);
+width: 400px;
+height: 230px;
+border-radius: 15px;
+box-shadow: 0px 0px 10px 1px rgb(215, 215, 215);
+text-align: center;
+transition: 0.2s;
+
+}
+
+main nav b {
+font-size: 35px;
+line-height: 3;
+
+}
+
+main nav:hover{
+transform: translateY(-20px) 
+
+}
+
+.secc {
+background-color: rgb(255, 255, 255);
+padding: 105px 0px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+gap: 20px;
+
+}
+
+.secc span {
+background-color: rgb(255, 255, 255);
+width: 400px;
+padding: 30px 0px;
+border-radius: 15px;
+box-shadow: 0px 0px 7px 1px rgb(215, 215, 215);
+
+}
+
+.secc h1 {
+margin: 0px 140px 25px;
+letter-spacing: 1px;
+width: 100%;
+
+}
+
+.secc ul {
+font-size: 18px;
+white-space: nowrap;
+
+
+}
+
+.secc h2 {
+margin-left: 25px;
+
+}
+
+article {
+background-color: rgb(245, 245, 245);
+padding: 105px 0px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+gap: 20px;
+
+}
+
+article nav {
+background-color: white;
+width: 400px;
+height: 170px;
+border-radius: 15px;
+
+}
+
+article nav p {
+font-size: 17px;
+margin-left: 20px;
+
+}
+
+article h2 {
+margin: 0px 140px 25px;
+letter-spacing: 2px;
+width: 100%;
+font-size: 35px;
+
+}
+
+footer {
+background-color: rgb(255, 255, 255);
+padding: 105px 0px;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+gap: 30px;
+
+}
+
+footer span {
+background-color: white;
+width: 375px;
+height: 330px;
+border-radius: 15px;
+box-shadow: 0px 0px 7px 1px rgb(215, 215, 215);
+text-align: center;
+
+}
+
+footer h3 {
+margin: 0px 140px 25px;
+letter-spacing: 1px;
+width: 100%;
+font-size: 30px;
+}
+
+footer span h4 {
+font-size: 25px;
+letter-spacing: 2px;
+
+}
+
+.hh1 {
+font-size: 35px;
+color: rgb(0, 136, 255);
+
+}
+
+.hh2 {
+font-size: 35px;
+color: rgb(0, 136, 255);
+
+}
+
+.hh3 {
+font-size: 35px;
+color: rgb(0, 136, 255);
+
+}
+
+footer span ul {
+white-space: nowrap;
+margin-left: 80px;
+font-size: 17px;
+
+}
+
+footer span li {
+margin-right: 1px;
+
+}
+
+footer span button {
+background-color: rgb(0, 136, 255);
+border: 0px;
+margin-top: 16px;
+width: 95px;
+height: 40px;
+border-radius: 5px;
+cursor: pointer;
+
+
+}
+
+footer span button:hover {
+background-color: rgb(128, 0, 255);
+color: white;
+
+}
+
+.secc1 {
+background-color: white;
+padding: 105px 0px;
+
+
+}
+
+.secc1 input {
+width: 700px;
+height: 40px;
+border-radius: 5px;
+border: solid 1px rgb(180, 180, 180);
+margin-left: 440px;
+
+}
+
+.secc1 select {
+width: 680px;
+height: 40px;
+border-radius: 5px;
+border: solid 1px rgb(180, 180, 180);
+margin-left: 440px;
+
+}
+
+.secc1 button {
+background-color: rgb(0, 136, 255);
+color: white;
+border: 0px;
+margin-top: 16px;
+width: 200px;
+height: 40px;
+border-radius: 5px;
+margin-left: 440px;
+cursor: pointer;
+
+}
+
+.secc1 h2 {
+margin: 0px 140px 25px;
+letter-spacing: 1px;
+width: 90%;
+font-size: 30px;
+
+}
+
+.secc1 button:hover {
+background-color: rgb(128, 0, 255);
+color: white;
+
+}
+
+.foot {
+background-color: rgb( 55, 55, 55);
+margin-top: 80px;
+color: rgb(255, 255, 255);
+padding: 10px 0px ;
+
+}
+
+.foot p {
+font-size: 20px;
+text-align: center;
+font-family: monospace;
+
+}
+
+a {
+color: white;
+text-decoration: none;
+
+}
+
+@media screen and (max-width:1025px) {
+.secc1 input {
+
+margin-left: 310px;
+
+}
+
+.secc1 select {
+
+margin-left: 310px;
+
+}     
+.secc1 h2 {
+
+font-size: 30px;
+width: 80%;
+}
+
+}
+
+@media screen and (max-width:769px) {
+
+.secc1 input {
+
+margin-left: 30px;
+
+}
+
+.secc1 select {
+
+margin-left: 45px;
+
+}     
+.secc1 h2 {
+
+font-size: 30px;
+width: 80%;
+}   
+
+div {
+flex-wrap: wrap;
+
+}
+
+.secc1 button {
+margin-left: 290px;
+
+}
+
+
+}
+@media screen and (max-width:426px) {
+
+.secc1 input {
+
+margin-left: 35px;
+width: 350px;
+
+}
+
+.secc1 select {
+
+margin-left: 42px;
+width: 340px;
+
+}     
+.secc1 h2 {
+
+font-size: 30px;
+width: 60%;
+margin-left: 100px;
+
+
+}   
+
+.secc1 button {
+margin-left: 115px;
+
+}
+
+.secc h1 {
+white-space: nowrap;
+
+}
+
+}
+
+@media screen and (max-width:376px) {
+
+.secc1 input {
+
+margin-left: 35px;
+width: 300px;
+
+}
+
+.secc1 select {
+
+margin-left: 38px;
+width: 300px;
+
+}
+
+div img {
+margin-right: 80px;
+
+}
+
+.secc1 button {
+margin-left: 90px;
+
+}
+
+header h1 {
+font-size: 45px;
+
+}
+
+div img {
+width: 100%;
+margin-left: 75px;
+
+}
+
+div p {
+width: 90%;
+margin-left: 20px;
+
+}
+
+div ul {
+width: 80%;
+margin-left: 20px;
+
+}
+
+header h2 {
+margin: 0px 100px 60px 0px;
+
+}
+
+}
+
+@media screen and (max-width:321px) {
+
+.secc1 input {
+
+margin-left: 30px;
+width: 250px;
+
+}
+
+.secc1 select {
+
+margin-left: 40px;
+width: 240px;
+
+}     
+.secc1 h2 {
+
+font-size: 30px;
+width: 60%;
+margin-left: 70px;
+
+}   
+
+.secc1 button {
+margin-left: 60px;
+
+}
+
+div h3 {
+white-space: nowrap;
+
+
+}
+}
